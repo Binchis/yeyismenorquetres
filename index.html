@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUSEO — 0.1 flaws and all</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+</head>
+<body>
+    <div class="paper-grain"></div>
+
+    <header class="ticket-header">
+        <div class="ticket-top">
+            <span>ADMIT ONE // EXHIBICIÓN PRIVADA</span>
+            <span>NO. 001-W2E</span>
+        </div>
+        <h1 class="museum-title">archivos & recuerdos</h1>
+        <blockquote class="hero-quote">“voy a inmortalizar tu existencia con lo que hago”</blockquote>
+        <p class="museum-subtitle">una colección de cosas hechas para ti — 0.1 flaws and all</p>
+        <div class="wave-divider">
+            <svg viewBox="0 0 600 40" preserveAspectRatio="none">
+                <path d="M0,20 Q75,5 150,20 T300,20 T450,20 T600,20" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M0,28 Q75,13 150,28 T300,28 T450,28 T600,28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+        </div>
+        <div class="ticket-meta">
+            <span>SALA 01: ILUSTRACIÓN</span>
+            <span>SALA 02: ESCULTURA 3D</span>
+            <span>SALA 03: PROYECCIÓN</span>
+        </div>
+    </header>
+
+    <main class="museum-container">
+        <section class="gallery-section" id="dibujos">
+            <div class="section-label">
+                <span class="index-num">01.</span>
+                <h2>moodboard & trazos</h2>
+                <span class="tag-pill">2D ARCHIVE</span>
+            </div>
+
+            <div class="collage-grid">
+                <article class="art-card tape-top-left" data-title="Estesi" data-date="2026 // 2D" data-desc="Ilustración digital hecha pensando en esta colección.">
+                    <div class="cyanotype-frame">
+                        <img src="assets/images/estesi.png" alt="Estesi">
+                    </div>
+                    <div class="card-caption">
+                        <span>FIG. 01 — estesi.png</span>
+                        <span class="view-btn">[VER FICHA]</span>
+                    </div>
+                </article>
+
+                <article class="art-card tilt-right tape-top-right" data-title="Jess" data-date="2026 // 2D" data-desc="Estudio de personaje y atmósfera.">
+                    <div class="cyanotype-frame">
+                        <img src="assets/images/jess.png" alt="Jess">
+                    </div>
+                    <div class="card-caption">
+                        <span>FIG. 02 — jess.png</span>
+                        <span class="view-btn">[VER FICHA]</span>
+                    </div>
+                </article>
+
+                <article class="art-card tilt-left" data-title="Recorte W2E" data-date="2026 // COLLAGE" data-desc="Referencia visual y mood del archivo.">
+                    <div class="cyanotype-frame">
+                        <img src="assets/images/YA.png" alt="Recorte">
+                    </div>
+                    <div class="card-caption">
+                        <span>FIG. 03 — ya.png</span>
+                        <span class="view-btn">[VER FICHA]</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="gallery-section" id="modelos">
+            <div class="section-label">
+                <span class="index-num">02.</span>
+                <h2>vitrinas 3d</h2>
+                <span class="tag-pill">INTERACTIVE .GLB</span>
+            </div>
+
+            <div class="models-grid">
+                <div class="cd-case-wrapper">
+                    <div class="cd-spine">TRACK 01 // NEON SOLITUDE</div>
+                    <div class="cd-viewer">
+                        <model-viewer 
+                            src="assets/models/neon_solitudee.glb" 
+                            alt="Neon Solitude 3D" 
+                            auto-rotate 
+                            camera-controls 
+                            shadow-intensity="1"
+                            environment-image="neutral">
+                        </model-viewer>
+                    </div>
+                    <div class="cd-footer">
+                        <span>ARRASTRA PARA ROTAR // SCROLL PARA ZOOM</span>
+                    </div>
+                </div>
+
+                <div class="cd-case-wrapper">
+                    <div class="cd-spine">TRACK 02 // PLAID REVERIE</div>
+                    <div class="cd-viewer">
+                        <model-viewer 
+                            src="assets/models/plaid_reverie.glb" 
+                            alt="Plaid Reverie 3D" 
+                            auto-rotate 
+                            camera-controls 
+                            shadow-intensity="1"
+                            environment-image="neutral">
+                        </model-viewer>
+                    </div>
+                    <div class="cd-footer">
+                        <span>ARRASTRA PARA ROTAR // SCROLL PARA ZOOM</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section" id="animaciones">
+            <div class="section-label">
+                <span class="index-num">03.</span>
+                <h2>sala de proyección</h2>
+                <span class="tag-pill">MOTION ARCHIVE</span>
+            </div>
+
+            <div class="videos-grid">
+                <div class="crt-frame">
+                    <div class="crt-header">
+                        <span>REC ● ANYE_3.MP4</span>
+                        <a href="assets/videos/anye_3.mp4" download="anye_3.mp4" class="dl-link">[↓ GUARDAR]</a>
+                    </div>
+                    <video src="assets/videos/anye_3.mp4" controls loop muted playsinline></video>
+                </div>
+
+                <div class="crt-frame">
+                    <div class="crt-header">
+                        <span>REC ● JESS3_2.MP4</span>
+                        <a href="assets/videos/jess3_2.mp4" download="jess3_2.mp4" class="dl-link">[↓ GUARDAR]</a>
+                    </div>
+                    <video src="assets/videos/jess3_2.mp4" controls loop muted playsinline></video>
+                </div>
+
+                <div class="crt-frame">
+                    <div class="crt-header">
+                        <span>REC ● FIN.MP4</span>
+                        <a href="assets/videos/fin.mp4" download="fin.mp4" class="dl-link">[↓ GUARDAR]</a>
+                    </div>
+                    <video src="assets/videos/fin.mp4" controls loop muted playsinline></video>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="mini-player" id="miniPlayer">
+        <div class="disc-spin" id="discIcon"></div>
+        <div class="track-info">
+            <span class="track-name">seasons — wave to earth</span>
+            <span class="track-status" id="playerStatus">PAUSADO</span>
+        </div>
+        <button class="player-btn" id="playPauseBtn">PLAY</button>
+        <audio id="bgAudio" loop>
+            <source src="assets/audio/bgm.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="modal-overlay" id="artModal">
+        <div class="modal-ticket">
+            <div class="modal-actions">
+                <a id="modalDownloadBtn" href="" download class="action-btn">[↓ DESCARGAR]</a>
+                <button class="action-btn" id="closeModalBtn">[X] CERRAR</button>
+            </div>
+            <span class="modal-meta" id="modalDate"></span>
+            <h3 class="modal-title" id="modalTitle"></h3>
+            <div class="modal-img-box">
+                <img id="modalImg" src="" alt="">
+            </div>
+            <p class="modal-desc" id="modalDesc"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
