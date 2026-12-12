@@ -32,6 +32,33 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
+    const viewers = document.querySelectorAll('.cd-viewer');
+    viewers.forEach(viewer => {
+        const btn = viewer.querySelector('.model-poster-btn');
+        if (!btn) return;
+
+        btn.addEventListener('click', () => {
+            const src = viewer.dataset.modelSrc;
+            const alt = viewer.dataset.modelAlt || 'Modelo 3D';
+
+            btn.textContent = '[ CARGANDO MODELO 3D... ]';
+
+            const modelViewer = document.createElement('model-viewer');
+            modelViewer.setAttribute('src', src);
+            modelViewer.setAttribute('alt', alt);
+            modelViewer.setAttribute('auto-rotate', '');
+            modelViewer.setAttribute('camera-controls', '');
+            modelViewer.setAttribute('shadow-intensity', '1');
+            modelViewer.setAttribute('environment-image', 'neutral');
+
+            modelViewer.addEventListener('load', () => {
+                btn.remove();
+            }, { once: true });
+
+            viewer.appendChild(modelViewer);
+        });
+    });
+
     const playPauseBtn = document.getElementById('playPauseBtn');
     const bgAudio = document.getElementById('bgAudio');
     const discIcon = document.getElementById('discIcon');
